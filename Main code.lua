@@ -73,7 +73,7 @@ local function mainLoop()
         local currentTime = tick()
         
         -- 检查是否需要传送（每10秒）
-        if currentTime - lastTeleportTime >= 10 then
+        if currentTime - lastTeleportTime >= 3 then
             teleportToPooos()
             lastTeleportTime = currentTime
         end
